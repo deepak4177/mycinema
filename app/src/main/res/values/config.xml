@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ==========================================================
+   सिर्फ़ इस फ़ाइल में बदलाव करना है:
+   1. app_name  -> ऐप का नाम (फ़ोन/TV पर यही दिखेगा)
+   2. start_url -> आपकी वेबसाइट का URL (https:// के साथ)
+   3. block_external_navigation:
+        true  = ऐप सिर्फ़ आपकी साइट के अंदर चलेगी, दूसरी साइट पर रीडायरेक्ट ब्लॉक
+        false = दूसरी साइट्स के लिंक भी ऐप में खुल जाएंगे
+  ==========================================================
+-->
+<resources>
+    <string name="app_name">My Cinema</string>
+    <string name="start_url">https://test.com</string>
+    <bool name="block_external_navigation">true</bool>
+</resources>
